@@ -8,19 +8,6 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:f13000c0-42c7-4f57-8730-aaade42a8cce@ief-dressage.com
-DTSTAMP:20251102T171458Z
-DTSTART;VALUE=DATE:20251129
-DTEND;VALUE=DATE:20251130
-SUMMARY:תחרות דירוג 3
-LOCATION:חוות אייל
-DESCRIPTION:תחרות דרוג לאליפות ישראל 3 - דרוג ל
- אליפות ליגה צעירה 3 - דרוג לאליפות גביע ה
- מדינה 3 - דרוג אישי
-URL:https://www.ief.org.il/html5/EventProLookup.taf?_id=64076&did=6806&G=
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:5a8050a5-6003-4448-9186-f7ab09d8c1fa@ief-dressage.com
 DTSTAMP:20251108T162150Z
 DTSTART;VALUE=DATE:20251130
