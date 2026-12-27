@@ -8,20 +8,6 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:9b3ae3f4-ebf5-4848-a05e-6c65f0dc2ee3@ief-dressage.com
-DTSTAMP:20251209T074906Z
-DTSTART;VALUE=DATE:20251226
-DTEND;VALUE=DATE:20251227
-SUMMARY:תחרות דירוג 4
-LOCATION:חוות דאבל קיי
-DESCRIPTION:תחרות דרוג לאליפות ישראל 4 - דרוג ל
- אליפות ליגה צעירה 4 - דרוג לאליפות גביע ה
- מדינה 4 - דרוג אישי
-URL:https://www.ief.org.il/html5/EventproLookup.taf?_function=details&_ID=
- 64077&did=6806&G=11700&SM=12286
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:7f111cc9-7177-4ac5-bb99-bdb7249eb645@ief-dressage.com
 DTSTAMP:20251209T074942Z
 DTSTART;VALUE=DATE:20251227
