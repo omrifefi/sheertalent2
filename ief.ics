@@ -8,20 +8,6 @@ X-WR-TIMEZONE:Asia/Jerusalem
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:7f111cc9-7177-4ac5-bb99-bdb7249eb645@ief-dressage.com
-DTSTAMP:20251209T074942Z
-DTSTART;VALUE=DATE:20251227
-DTEND;VALUE=DATE:20251228
-SUMMARY:תחרות דירוג 5
-LOCATION:חוות דאבל קיי
-DESCRIPTION:תחרות דרוג לאליפות ישראל 5 - דרוג ל
- אליפות ליגה צעירה 5 - דרוג לאליפות גביע ה
- מדינה 5 - דרוג אישי
-URL:https://www.ief.org.il/html5/EventproLookup.taf?function=details&_ID=6
- 4078&did=6806&G=11700&SM=12286
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:815c00eb-c27a-4d70-928f-4f6a077f9c2d@ief-dressage.com
 DTSTAMP:20251108T162139Z
 DTSTART;VALUE=DATE:20251231
